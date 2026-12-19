@@ -28,7 +28,7 @@
   />
 </a>
 &nbsp;
-<a href=" https://josuejure.github.io/React-TypeScript-Portfolio/">
+<a href=" https://josuejure.github.io/React-TypeScript-Portfolio">
   <img
     alt="Portfolio"
     src="https://img.shields.io/badge/Portfolio-7E3ACE?style=flat&logo=google-chrome&logoColor=white"
